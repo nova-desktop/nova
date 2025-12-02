@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+
+xhost +SI:localuser:root
+sudo $1
+
+xhost -SI:localuser:root
+
+xhost
